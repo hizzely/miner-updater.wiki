@@ -1,0 +1,18 @@
+**1.0.0.0**
+- `ProgramName` Give the Updater a name.
+- `IsFirstTime` Enable/Disable PreExecutionScript (PXS) for first time run. PXS is basically a script, application or any executable commands that get executed right after you start the Updater.  
+-- Value 'false' will make the Updater **executing** PXS and expecting anything you set in PreExecApp* will return error code 0 (no error) when exiting, otherwise the Updater will stop and you have to restart it.  
+-- Value 'true' will make the Updater **not executing** PXS. If your PXS job is involving stopping app process, you may want to set it to this value if you run the Updater for the first time.
+- `PreExecAppPath` Define what or where an executable will be called when PXS get executed.
+- `PreExecAppArgs` Define arguments for the executable you set on `PreExecAppPath` if any.
+- `AppFolder` Define where your application (will) reside
+- `AppBackupDirectory` Define where your backup files will be placed.
+- `AppUpdateFileName` Define a name and archive file extension of the downloaded update file.
+- `AppUpdateFolderName` Define where your downloaded update file will be placed.
+- `AppUpdateTempExtractDir` Define where the Updater will be placing the extracted update file temporarily.
+- `LocalHashFile` Define a path, name, and text extension of the Local Hash file.
+- `ServerHashUrl` Define a URL where the Updater should lookup for Server Hash.
+- `ServerUpdateFileUrl` Define a URL where the Updater should lookup for Update file.
+- `ExceptionLogFile` Define a name, and text file extension for the Updater to write a stacktrace to, in case there is an Exception.
+- `LaunchProgram` Define an executable that will get launched when the Updater get the same hash.
+- `LaunchProgramArgs` Define arguments for the executable you set on `LaunchProgram` if any.
